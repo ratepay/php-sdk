@@ -1,7 +1,7 @@
 {
   "name": "ratepay/php-sdk",
   "description": "Ratepay PHP SDK",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "type": "library",
   "homepage": "https://docs.ratepay.com",
@@ -16,7 +16,7 @@
     }
   ],
   "require": {
-    "ratepay/php-library": "2.0.0"
+    "ratepay/php-library": "2.0.2"
   },
   "minimum-stability": "dev"
 }
